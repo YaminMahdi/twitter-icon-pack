@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <category title="Classic Twitter icons" />
     <item drawable="ic_twitter0" />
     <item drawable="ic_twitter1" />
     <item drawable="ic_twitter2" />

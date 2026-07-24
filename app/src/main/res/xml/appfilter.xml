@@ -1,9 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <item
-        component="ComponentInfo{com.twitter.android/com.twitter.app.main.MainActivity}"
-        drawable="ic_twitter0" />
-    <item
-        component="ComponentInfo{com.twitter.android/.StartActivity}"
-        drawable="ic_twitter0" />
+    <item component="ComponentInfo{com.twitter.android/com.twitter.app.main.MainActivity}" drawable="ic_twitter0" />
+    <item component="ComponentInfo{com.twitter.android/.StartActivity}" drawable="ic_twitter0" />
+    <item component="ComponentInfo{com.mlab.bird.azure/.Icon01}" drawable="ic_twitter0" />
+    <item component="ComponentInfo{com.mlab.bird.cobalt/.Icon02}" drawable="ic_twitter1" />
+    <item component="ComponentInfo{com.mlab.bird.cerulean/.Icon03}" drawable="ic_twitter2" />
+    <item component="ComponentInfo{com.mlab.bird.sapphire/.Icon04}" drawable="ic_twitter3" />
+    <item component="ComponentInfo{com.mlab.bird.indigo/.Icon05}" drawable="ic_twitter4" />
+    <item component="ComponentInfo{com.mlab.bird.skyline/.Icon06}" drawable="ic_twitter5" />
+    <item component="ComponentInfo{com.mlab.bird.bluejay/.Icon07}" drawable="ic_twitter6" />
+    <item component="ComponentInfo{com.mlab.bird.feather/.Icon08}" drawable="ic_twitter7" />
+    <item component="ComponentInfo{com.mlab.bird.flight/.Icon09}" drawable="ic_twitter8" />
+    <item component="ComponentInfo{com.mlab.bird.nestling/.Icon10}" drawable="ic_twitter9" />
+    <item component="ComponentInfo{com.mlab.bird.horizon/.Icon11}" drawable="ic_twitter10" />
+    <item component="ComponentInfo{com.mlab.bird.breeze/.Icon12}" drawable="ic_twitter11" />
+    <item component="ComponentInfo{com.mlab.bird.cloudlet/.Icon13}" drawable="ic_twitter12" />
+    <item component="ComponentInfo{com.mlab.bird.songbird/.Icon14}" drawable="ic_twitter13" />
+    <item component="ComponentInfo{com.mlab.bird.wingtip/.Icon15}" drawable="ic_twitter14" />
+    <item component="ComponentInfo{com.mlab.bird.sunrise/.Icon16}" drawable="ic_twitter15" />
+    <item component="ComponentInfo{com.mlab.bird.daybreak/.Icon17}" drawable="ic_twitter16" />
+    <item component="ComponentInfo{com.mlab.bird.morning/.Icon18}" drawable="ic_twitter17" />
+    <item component="ComponentInfo{com.mlab.bird.twilight/.Icon19}" drawable="ic_twitter18" />
+    <item component="ComponentInfo{com.mlab.bird.starlight/.Icon20}" drawable="ic_twitter19" />
+    <item component="ComponentInfo{com.mlab.bird.moonbeam/.Icon21}" drawable="ic_twitter20" />
+    <item component="ComponentInfo{com.mlab.bird.rainfall/.Icon22}" drawable="ic_twitter21" />
+    <item component="ComponentInfo{com.mlab.bird.riverblue/.Icon23}" drawable="ic_twitter22" />
+    <item component="ComponentInfo{com.mlab.bird.oceanic/.Icon24}" drawable="ic_twitter23" />
+    <item component="ComponentInfo{com.mlab.bird.lagoon/.Icon25}" drawable="ic_twitter24" />
+    <item component="ComponentInfo{com.mlab.bird.glacier/.Icon26}" drawable="ic_twitter25" />
+    <item component="ComponentInfo{com.mlab.bird.frosted/.Icon27}" drawable="ic_twitter26" />
+    <item component="ComponentInfo{com.mlab.bird.silverwing/.Icon28}" drawable="ic_twitter27" />
+    <item component="ComponentInfo{com.mlab.bird.nightwing/.Icon29}" drawable="ic_twitter28" />
+    <item component="ComponentInfo{com.mlab.bird.retroblue/.Icon30}" drawable="ic_twitter29" />
+    <item component="ComponentInfo{com.mlab.bird.classicbird/.Icon31}" drawable="ic_twitter30" />
+    <item component="ComponentInfo{com.mlab.bird.tweetmark/.Icon32}" drawable="ic_twitter31" />
+    <item component="ComponentInfo{com.mlab.bird.socialblue/.Icon33}" drawable="ic_twitter32" />
+    <item component="ComponentInfo{com.mlab.bird.oldschool/.Icon34}" drawable="ic_twitter33" />
+    <item component="ComponentInfo{com.mlab.bird.finalflight/.Icon35}" drawable="ic_twitter34" />
 </resources>
