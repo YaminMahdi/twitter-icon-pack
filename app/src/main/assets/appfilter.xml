@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item component="ComponentInfo{com.twitter.android/com.twitter.app.main.MainActivity}" drawable="ic_twitter0" />
+    <item component="ComponentInfo{com.twitter.android/.StartActivity}" drawable="ic_twitter0" />
+</resources>

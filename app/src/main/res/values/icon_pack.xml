@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>@drawable/ic_twitter0</item>
+        <item>@drawable/ic_twitter1</item>
+        <item>@drawable/ic_twitter2</item>
+        <item>@drawable/ic_twitter3</item>
+        <item>@drawable/ic_twitter4</item>
+        <item>@drawable/ic_twitter5</item>
+        <item>@drawable/ic_twitter6</item>
+        <item>@drawable/ic_twitter7</item>
+        <item>@drawable/ic_twitter8</item>
+        <item>@drawable/ic_twitter9</item>
+        <item>@drawable/ic_twitter10</item>
+        <item>@drawable/ic_twitter11</item>
+        <item>@drawable/ic_twitter12</item>
+        <item>@drawable/ic_twitter13</item>
+        <item>@drawable/ic_twitter14</item>
+        <item>@drawable/ic_twitter15</item>
+        <item>@drawable/ic_twitter16</item>
+        <item>@drawable/ic_twitter17</item>
+        <item>@drawable/ic_twitter18</item>
+        <item>@drawable/ic_twitter19</item>
+        <item>@drawable/ic_twitter20</item>
+        <item>@drawable/ic_twitter21</item>
+        <item>@drawable/ic_twitter22</item>
+        <item>@drawable/ic_twitter23</item>
+        <item>@drawable/ic_twitter24</item>
+        <item>@drawable/ic_twitter25</item>
+        <item>@drawable/ic_twitter26</item>
+        <item>@drawable/ic_twitter27</item>
+        <item>@drawable/ic_twitter28</item>
+        <item>@drawable/ic_twitter29</item>
+        <item>@drawable/ic_twitter30</item>
+        <item>@drawable/ic_twitter31</item>
+        <item>@drawable/ic_twitter32</item>
+        <item>@drawable/ic_twitter33</item>
+        <item>@drawable/ic_twitter34</item>
+    </string-array>
+</resources>

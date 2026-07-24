@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Twitter Icon Pack</string>
+    <string name="gallery_subtitle">%1$d classic Twitter icons. Save one as a PNG or choose it from a supported launcher.</string>
+    <string name="save">Save</string>
+    <string name="saved_to_downloads">%1$s saved to Downloads/Twitter Icon Pack</string>
+    <string name="save_failed">Could not save the icon. Please try again.</string>
+    <string name="storage_permission_denied">Storage access is needed to save icons on this Android version.</string>
 </resources>
